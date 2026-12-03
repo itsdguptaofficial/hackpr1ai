@@ -1,7 +1,7 @@
 # Project State
 
 ## Current Status
-Task plan approved. Ready to start implementation with `T-0006`.
+`T-0007` complete. Ready for `T-0008` and `T-0010`.
 
 ## Completed Tasks
 - `T-0001`: Initialize default branch (`main` in both repos).
@@ -9,9 +9,11 @@ Task plan approved. Ready to start implementation with `T-0006`.
 - `T-0003`: Add project docs.
 - `T-0004`: Add GitHub files.
 - `T-0005`: Add validation scripts.
+- `T-0006`: Create seed data and store module.
+- `T-0007`: Create shared validation and auth service.
 
 ## Active Blockers
 - None.
 
 ## Next Unblocked Task
-- `T-0006`: Create seed data and store module.
+- `T-0008`: Create discovery, matching, and request service (and `T-0010`: Build app shell, styles, and visitor views).

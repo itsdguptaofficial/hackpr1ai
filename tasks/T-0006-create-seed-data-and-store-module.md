@@ -2,8 +2,8 @@
 
 - **ID:** T-0006
 - **Title:** Create seed data and store module
-- **Owner:** TBD
-- **Status:** todo
+- **Owner:** itsdguptaofficial
+- **Status:** done
 - **Branch:** `feature/seed-and-store`
 - **Repos touched:** output
 - **Files touched:**
