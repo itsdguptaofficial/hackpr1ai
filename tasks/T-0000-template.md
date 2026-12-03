@@ -1,0 +1,22 @@
+# T-0000: Task Title
+
+- **ID:** T-0000
+- **Title:** `<STE-style instruction>`
+- **Owner:** `<GitHub username>`
+- **Status:** todo
+- **Branch:** `feature/short-name`
+- **Repos touched:** ai | output | both
+- **Files touched:**
+  - `ai:path/to/file`
+- **Blockers:** none
+- **Context files:**
+  - `state.md`
+- **Interface boundary:** none
+- **Acceptance criteria:**
+  - `<observable outcome>`
+- **Verification:**
+  - `<manual test steps>`
+- **Out of scope:**
+  - `<excluded items>`
+- **Handoff notes:**
+  - none

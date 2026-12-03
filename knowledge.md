@@ -1,0 +1,1 @@
+all allowed as html , css js and json

@@ -1,0 +1,35 @@
+# T-0003: Add project docs
+
+- **ID:** T-0003
+- **Title:** Add project docs
+- **Owner:** itsdguptaofficial
+- **Status:** done
+- **Branch:** `feature/bootstrap-agent-docs`
+- **Repos touched:** ai
+- **Files touched:**
+  - `ai:README.md`
+  - `ai:CONTRIBUTING.md`
+  - `ai:state.md`
+  - `ai:task-context.md`
+  - `ai:task-template.md`
+  - `ai:knowledge.md`
+  - `ai:docs/glossary.md`
+  - `ai:docs/architecture.md`
+  - `ai:docs/team.md`
+  - `ai:docs/decisions/0000-template.md`
+  - `ai:docs/ONBOARDING.md`
+  - `ai:docs/antigravity-settings.md`
+  - `ai:tasks/README.md`
+  - `ai:tasks/T-0000-template.md`
+  - `ai:tasks/T-0001-initialize-default-branch.md`
+  - `ai:tasks/T-0002-add-agent-rules.md`
+  - `ai:tasks/T-0003-add-project-docs.md`
+  - `ai:tasks/T-0004-add-github-files.md`
+  - `ai:tasks/T-0005-add-validation-scripts.md`
+- **Blockers:** T-0002
+- **Context files:** `AGENTS.md`
+- **Interface boundary:** none
+- **Acceptance criteria:** All docs and task templates exist and follow STE-style rules.
+- **Verification:** Run `python scripts/check_docs.py`.
+- **Out of scope:** Application code.
+- **Handoff notes:** none

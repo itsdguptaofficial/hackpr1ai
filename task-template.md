@@ -1,0 +1,24 @@
+# Task Template
+
+- **ID:** T-0000
+- **Title:** `<STE-style instruction>`
+- **Owner:** `<GitHub username from docs/team.md>`
+- **Status:** todo | in-progress | review | done
+- **Branch:** `feature/short-name`
+- **Repos touched:** ai | output | both
+- **Files touched:**
+  - `ai:path/to/file`
+  - `output:path/to/file`
+- **Blockers:** none
+- **Context files:**
+  - `state.md`
+  - `.agents/rules/knowledge-limit.md`
+- **Interface boundary:** `<inputs, outputs, or data contract>`
+- **Acceptance criteria:**
+  - `<observable outcome 1>`
+- **Verification:**
+  - `<manual test steps>`
+- **Out of scope:**
+  - `<excluded items>`
+- **Handoff notes:**
+  - `<notes for next agent>`
