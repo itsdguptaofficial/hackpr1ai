@@ -2,8 +2,8 @@
 
 - **ID:** T-0008
 - **Title:** Create discovery, matching, and request service
-- **Owner:** TBD
-- **Status:** todo
+- **Owner:** itsdguptaofficial
+- **Status:** done
 - **Branch:** `feature/matching-and-requests`
 - **Repos touched:** output
 - **Files touched:**

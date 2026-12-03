@@ -2,8 +2,8 @@
 
 - **ID:** T-0011
 - **Title:** Build student profile, matches, and request views
-- **Owner:** TBD
-- **Status:** todo
+- **Owner:** itsdguptaofficial
+- **Status:** done
 - **Branch:** `feature/student-ui`
 - **Repos touched:** output
 - **Files touched:**

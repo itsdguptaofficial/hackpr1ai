@@ -2,8 +2,8 @@
 
 - **ID:** T-0009
 - **Title:** Create review and admin moderation service
-- **Owner:** TBD
-- **Status:** todo
+- **Owner:** itsdguptaofficial
+- **Status:** done
 - **Branch:** `feature/reviews-and-admin`
 - **Repos touched:** output
 - **Files touched:**

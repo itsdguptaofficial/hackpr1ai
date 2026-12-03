@@ -2,8 +2,8 @@
 
 - **ID:** T-0010
 - **Title:** Build app shell, styles, and visitor views
-- **Owner:** TBD
-- **Status:** todo
+- **Owner:** itsdguptaofficial
+- **Status:** done
 - **Branch:** `feature/visitor-ui`
 - **Repos touched:** output
 - **Files touched:**

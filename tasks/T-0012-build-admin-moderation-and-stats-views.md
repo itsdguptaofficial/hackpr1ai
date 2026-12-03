@@ -2,8 +2,8 @@
 
 - **ID:** T-0012
 - **Title:** Build admin moderation and stats views
-- **Owner:** TBD
-- **Status:** todo
+- **Owner:** itsdguptaofficial
+- **Status:** done
 - **Branch:** `feature/admin-ui`
 - **Repos touched:** output
 - **Files touched:**
