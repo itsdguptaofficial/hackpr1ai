@@ -1,0 +1,31 @@
+# T-0010: Build app shell, styles, and visitor views
+
+- **ID:** T-0010
+- **Title:** Build app shell, styles, and visitor views
+- **Owner:** TBD
+- **Status:** todo
+- **Branch:** `feature/visitor-ui`
+- **Repos touched:** output
+- **Files touched:**
+  - `output:index.html`
+  - `output:css/styles.css`
+  - `output:js/router.js`
+  - `output:js/views/visitor.js`
+- **Blockers:**
+  - Prerequisite tasks: `T-0007`
+  - Open decisions: none
+- **Context files:**
+  - `state.md`
+  - `.agents/rules/design.md`
+  - `.agents/rules/knowledge-limit.md`
+- **Interface boundary:** Calls `store.js` and `app-service.js` (`logIn`, `signUp`, `searchListings`).
+- **Acceptance criteria:**
+  - Implements `#/`, `#/browse`, `#/user/:id`, `#/signup`, `#/login`, and `#/privacy` with `textContent` only.
+  - Meets WCAG 2.2 AA contrast, focus, and responsive rules at 320, 360, 768, and 1280px.
+  - Loads in under 2 seconds with clear empty and error states.
+- **Verification:**
+  - Test all visitor routes, keyboard navigation, and mobile/desktop viewports.
+- **Out of scope:**
+  - Student and Admin authenticated views.
+- **Handoff notes:**
+  - Update `state.md` after completion.

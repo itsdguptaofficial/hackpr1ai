@@ -1,0 +1,29 @@
+# T-0008: Create discovery, matching, and request service
+
+- **ID:** T-0008
+- **Title:** Create discovery, matching, and request service
+- **Owner:** TBD
+- **Status:** todo
+- **Branch:** `feature/matching-and-requests`
+- **Repos touched:** output
+- **Files touched:**
+  - `output:js/app-service.js`
+  - `output:js/validation.js`
+- **Blockers:**
+  - Prerequisite tasks: `T-0007`
+  - Open decisions: none
+- **Context files:**
+  - `state.md`
+  - `.agents/rules/knowledge-limit.md`
+- **Interface boundary:** `searchListings(filters)`, `getMutualMatches(userId)`, `createRequest(payload)`, `respondRequest(reqId, userId, action)`, `confirmCompletion(reqId, userId)`.
+- **Acceptance criteria:**
+  - Excludes private and banned users from search (Business Rule 6).
+  - Blocks self-requests (Business Rule 1) and duplicate pending requests (Business Rule 5).
+  - Only receiver accepts or rejects; only sender cancels while pending (Business Rule 3).
+  - Completed swaps cannot be edited or cancelled (Business Rule 4).
+- **Verification:**
+  - Test all 5 request states and business rules 1, 3, 4, 5, and 6.
+- **Out of scope:**
+  - Smart match ranking (bonus).
+- **Handoff notes:**
+  - Update `state.md` after completion.

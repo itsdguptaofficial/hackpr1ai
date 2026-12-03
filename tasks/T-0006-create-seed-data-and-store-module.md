@@ -1,0 +1,29 @@
+# T-0006: Create seed data and store module
+
+- **ID:** T-0006
+- **Title:** Create seed data and store module
+- **Owner:** TBD
+- **Status:** todo
+- **Branch:** `feature/seed-and-store`
+- **Repos touched:** output
+- **Files touched:**
+  - `output:data/seed.json`
+  - `output:js/store.js`
+- **Blockers:**
+  - Prerequisite tasks: `T-0005`
+  - Open decisions: none (defaults accepted)
+- **Context files:**
+  - `state.md`
+  - `task-context.md`
+  - `.agents/rules/knowledge-limit.md`
+- **Interface boundary:** `initStore() -> Promise<void>`, `getState() -> State`, `saveState(nextState) -> void`, `resetDemoData() -> Promise<void>`, `getCurrentUser() -> User|null`, `setCurrentUser(id|null) -> void`.
+- **Acceptance criteria:**
+  - Loads `data/seed.json` (10+ users including 1 admin, 15+ skills, planned mutual matches) on first run.
+  - Persists state in `localStorage` and isolates active user per tab in `sessionStorage`.
+  - `resetDemoData()` restores seed data.
+- **Verification:**
+  - Serve `./output` over localhost, inspect `localStorage` and `sessionStorage`, and test `resetDemoData()`.
+- **Out of scope:**
+  - UI views and auth hashing.
+- **Handoff notes:**
+  - Update `state.md` after completion.

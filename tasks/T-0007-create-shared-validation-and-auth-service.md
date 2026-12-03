@@ -1,0 +1,29 @@
+# T-0007: Create shared validation and auth service
+
+- **ID:** T-0007
+- **Title:** Create shared validation and auth service
+- **Owner:** TBD
+- **Status:** todo
+- **Branch:** `feature/validation-and-auth`
+- **Repos touched:** output
+- **Files touched:**
+  - `output:js/validation.js`
+  - `output:js/app-service.js`
+- **Blockers:**
+  - Prerequisite tasks: `T-0006`
+  - Open decisions: none
+- **Context files:**
+  - `state.md`
+  - `.agents/rules/knowledge-limit.md`
+- **Interface boundary:** `signUp(data)`, `logIn(email, password)`, `logOut()`, `deleteAccount(userId)`, `updateProfile(userId, patch)` returning `{ ok, data, errors }`.
+- **Acceptance criteria:**
+  - Requires 18+ consent on signup.
+  - Banned users cannot log in (Business Rule 6).
+  - Same skill and level cannot be both offered and wanted (Business Rule 2).
+  - Deleting a skill keeps swap history (Business Rule 7).
+- **Verification:**
+  - Test signup, login, banned login failure, duplicate skill+level error, and account deletion.
+- **Out of scope:**
+  - UI DOM rendering.
+- **Handoff notes:**
+  - Update `state.md` after completion.

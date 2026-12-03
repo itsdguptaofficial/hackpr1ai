@@ -1,0 +1,28 @@
+# T-0011: Build student profile, matches, and request views
+
+- **ID:** T-0011
+- **Title:** Build student profile, matches, and request views
+- **Owner:** TBD
+- **Status:** todo
+- **Branch:** `feature/student-ui`
+- **Repos touched:** output
+- **Files touched:**
+  - `output:js/views/student.js`
+- **Blockers:**
+  - Prerequisite tasks: `T-0008`, `T-0010`
+  - Open decisions: none
+- **Context files:**
+  - `state.md`
+  - `.agents/rules/design.md`
+  - `.agents/rules/knowledge-limit.md`
+- **Interface boundary:** Calls `app-service.js` (`updateProfile`, `getMutualMatches`, `createRequest`, `respondRequest`, `confirmCompletion`, `submitReview`, `createReport`).
+- **Acceptance criteria:**
+  - Implements `#/profile`, `#/matches`, and `#/requests` with the Swap Block component.
+  - Highlights mutual matches in `--color-match` and enforces all 7 business rules in the UI.
+  - Re-renders on `storage` events without stealing focus.
+- **Verification:**
+  - Run a two-tab demo: send request, accept, complete, and review.
+- **Out of scope:**
+  - Admin views.
+- **Handoff notes:**
+  - Update `state.md` after completion.

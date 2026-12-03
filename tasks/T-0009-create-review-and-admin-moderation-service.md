@@ -1,0 +1,27 @@
+# T-0009: Create review and admin moderation service
+
+- **ID:** T-0009
+- **Title:** Create review and admin moderation service
+- **Owner:** TBD
+- **Status:** todo
+- **Branch:** `feature/reviews-and-admin`
+- **Repos touched:** output
+- **Files touched:**
+  - `output:js/app-service.js`
+- **Blockers:**
+  - Prerequisite tasks: `T-0008`
+  - Open decisions: none
+- **Context files:**
+  - `state.md`
+  - `.agents/rules/knowledge-limit.md`
+- **Interface boundary:** `submitReview(swapId, userId, rating, comment)`, `createReport(payload)`, `adminAction(adminId, reportId, action, note)`, `getAdminStats()`.
+- **Acceptance criteria:**
+  - Allows one 1-5 star review per participant per completed swap and computes average and count.
+  - Admin can warn, ban, or remove a listing.
+  - `getAdminStats()` returns total users, active swaps, completed swaps, and popular skills.
+- **Verification:**
+  - Submit a review, submit a report, run admin ban, and verify stats.
+- **Out of scope:**
+  - Reputation score and badges (bonus).
+- **Handoff notes:**
+  - Update `state.md` after completion.
