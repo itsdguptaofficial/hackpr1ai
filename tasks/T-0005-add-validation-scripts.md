@@ -1,0 +1,22 @@
+# T-0005: Add validation scripts
+
+- **ID:** T-0005
+- **Title:** Add validation scripts
+- **Owner:** itsdguptaofficial
+- **Status:** done
+- **Branch:** `feature/bootstrap-agent-docs`
+- **Repos touched:** both
+- **Files touched:**
+  - `ai:scripts/check_docs.py`
+  - `ai:scripts/check_output.py`
+  - `ai:.gitignore`
+  - `ai:.editorconfig`
+  - `ai:.gitattributes`
+  - `output:.gitattributes`
+- **Blockers:** T-0004
+- **Context files:** `.agents/rules/stack.md`
+- **Interface boundary:** none
+- **Acceptance criteria:** Both `check_docs.py` and `check_output.py` exit with code 0.
+- **Verification:** Run `python scripts/check_docs.py` and `python scripts/check_output.py`.
+- **Out of scope:** Application code.
+- **Handoff notes:** none

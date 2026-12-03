@@ -1,0 +1,23 @@
+# T-0002: Add agent rules
+
+- **ID:** T-0002
+- **Title:** Add agent rules
+- **Owner:** itsdguptaofficial
+- **Status:** done
+- **Branch:** `feature/bootstrap-agent-docs`
+- **Repos touched:** ai
+- **Files touched:**
+  - `ai:AGENTS.md`
+  - `ai:.agents/rules/stack.md`
+  - `ai:.agents/rules/conventions.md`
+  - `ai:.agents/rules/git-workflow.md`
+  - `ai:.agents/rules/writing-ste.md`
+  - `ai:.agents/rules/knowledge-limit.md`
+  - `ai:.agents/rules/design.md`
+- **Blockers:** T-0001
+- **Context files:** `knowledge.md`
+- **Interface boundary:** none
+- **Acceptance criteria:** `AGENTS.md` is 60 lines or fewer and all rule files pass `scripts/check_docs.py`.
+- **Verification:** Run `python scripts/check_docs.py`.
+- **Out of scope:** Application code.
+- **Handoff notes:** Custom `design.md` kept whole with strict frontmatter.
