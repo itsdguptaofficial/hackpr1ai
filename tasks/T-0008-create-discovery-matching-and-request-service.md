@@ -2,8 +2,8 @@
 
 - **ID:** T-0008
 - **Title:** Create discovery, matching, and request service
-- **Owner:** TBD
-- **Status:** todo
+- **Owner:** ojasvaagarwal
+- **Status:** done
 - **Branch:** `feature/matching-and-requests`
 - **Repos touched:** output
 - **Files touched:**
@@ -26,4 +26,4 @@
 - **Out of scope:**
   - Smart match ranking (bonus).
 - **Handoff notes:**
-  - Update `state.md` after completion.
+  - Updated `state.md` and verified all 5 request states and business rules 1, 3, 4, 5, and 6.
