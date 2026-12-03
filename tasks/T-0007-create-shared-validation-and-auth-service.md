@@ -2,8 +2,8 @@
 
 - **ID:** T-0007
 - **Title:** Create shared validation and auth service
-- **Owner:** TBD
-- **Status:** todo
+- **Owner:** itsdguptaofficial
+- **Status:** done
 - **Branch:** `feature/validation-and-auth`
 - **Repos touched:** output
 - **Files touched:**
