@@ -2,8 +2,8 @@
 
 - **ID:** T-0014
 - **Title:** Add smart match ranking, reputation, and badges
-- **Owner:** TBD
-- **Status:** todo
+- **Owner:** itsdguptaofficial
+- **Status:** done
 - **Branch:** `feature/bonus-ranking-badges`
 - **Repos touched:** output
 - **Files touched:**

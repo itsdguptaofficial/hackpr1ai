@@ -1,14 +1,14 @@
 # Project State
 
 ## Current Status
-`T-0013` complete. Ready for `T-0014` (Bonus features).
+All planned tasks (`T-0001`–`T-0014`) are complete!
 
 ## Completed Tasks
-- `T-0001`–`T-0012`: Bootstrap, backend services, visitor UI, student UI, admin UI.
-- `T-0013`: Add setup and data model README.
+- `T-0001`–`T-0013`: Bootstrap, Core MVP, and README.
+- `T-0014`: Add smart match ranking, reputation, and badges.
 
 ## Active Blockers
 - None.
 
 ## Next Unblocked Task
-- `T-0014`: Add smart match ranking, reputation, and badges.
+- None (ready for final review, demo, and PR merge).
