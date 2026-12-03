@@ -1,0 +1,26 @@
+# T-0014: Add smart match ranking, reputation, and badges
+
+- **ID:** T-0014
+- **Title:** Add smart match ranking, reputation, and badges
+- **Owner:** TBD
+- **Status:** todo
+- **Branch:** `feature/bonus-ranking-badges`
+- **Repos touched:** output
+- **Files touched:**
+  - `output:js/app-service.js`
+  - `output:js/views/student.js`
+- **Blockers:**
+  - Prerequisite tasks: `T-0012`
+  - Open decisions: none
+- **Context files:**
+  - `state.md`
+  - `.agents/rules/design.md`
+- **Interface boundary:** Extends `getMutualMatches` and profile trust summary.
+- **Acceptance criteria:**
+  - Ranks mutual matches by availability overlap and displays reputation score and badges without automatic bans.
+- **Verification:**
+  - Verify ranking order and badge display on profile and match cards.
+- **Out of scope:**
+  - Core MVP (already complete).
+- **Handoff notes:**
+  - Update `state.md` after completion.

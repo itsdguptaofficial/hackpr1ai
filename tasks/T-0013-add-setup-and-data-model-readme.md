@@ -1,0 +1,25 @@
+# T-0013: Add setup and data model README
+
+- **ID:** T-0013
+- **Title:** Add setup and data model README
+- **Owner:** TBD
+- **Status:** todo
+- **Branch:** `feature/setup-readme`
+- **Repos touched:** ai
+- **Files touched:**
+  - `ai:README.md`
+- **Blockers:**
+  - Prerequisite tasks: `T-0009`, `T-0012`
+  - Open decisions: none
+- **Context files:**
+  - `state.md`
+  - `task-context.md`
+- **Interface boundary:** none
+- **Acceptance criteria:**
+  - Explains how to serve `./output` over localhost, documents all JSON collections, and includes a 3-5 minute demo script.
+- **Verification:**
+  - Follow setup steps in a fresh browser and run `python scripts/check_docs.py`.
+- **Out of scope:**
+  - Output repo files.
+- **Handoff notes:**
+  - Update `state.md` after completion.

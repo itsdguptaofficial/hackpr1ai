@@ -1,0 +1,27 @@
+# T-0012: Build admin moderation and stats views
+
+- **ID:** T-0012
+- **Title:** Build admin moderation and stats views
+- **Owner:** TBD
+- **Status:** todo
+- **Branch:** `feature/admin-ui`
+- **Repos touched:** output
+- **Files touched:**
+  - `output:js/views/admin.js`
+- **Blockers:**
+  - Prerequisite tasks: `T-0009`, `T-0010`
+  - Open decisions: none
+- **Context files:**
+  - `state.md`
+  - `.agents/rules/design.md`
+- **Interface boundary:** Calls `app-service.js` (`adminAction`, `getAdminStats`).
+- **Acceptance criteria:**
+  - Implements `#/admin/reports` and `#/admin/stats`.
+  - Provides Warn, Remove listing, and Ban actions with confirmation dialogs.
+  - Displays total users, active swaps, completed swaps, and popular skills.
+- **Verification:**
+  - Report a user, log in as admin, ban the user, and verify stats and blocked login.
+- **Out of scope:**
+  - Bonus features.
+- **Handoff notes:**
+  - Update `state.md` after completion.
