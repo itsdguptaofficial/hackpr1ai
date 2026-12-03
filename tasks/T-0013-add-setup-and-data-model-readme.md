@@ -2,8 +2,8 @@
 
 - **ID:** T-0013
 - **Title:** Add setup and data model README
-- **Owner:** TBD
-- **Status:** todo
+- **Owner:** itsdguptaofficial
+- **Status:** done
 - **Branch:** `feature/setup-readme`
 - **Repos touched:** ai
 - **Files touched:**
